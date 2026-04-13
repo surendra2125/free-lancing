@@ -1,0 +1,43 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fff8f0;color:#333;padding-top:70px}
+
+header{position:fixed;top:0;width:100%;background:#ff7f50;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;color:white;z-index:1000}
+nav a{margin-left:15px;color:white;text-decoration:none;font-weight:bold}
+
+.hero{position:relative;height:70vh;overflow:hidden}
+body.searching .hero{display:none}
+
+.slider{display:flex;width:300%;height:100%;transition:transform 1s ease-in-out}
+.slide{width:100%;height:100%;background-size:cover;background-position:center;flex-shrink:0}
+
+.hero-content{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;color:white}
+
+.dots{position:absolute;bottom:15px;left:50%;transform:translateX(-50%);display:flex;gap:10px}
+.dot{width:12px;height:12px;border-radius:50%;background:white;opacity:0.5;cursor:pointer}
+.dot.active{opacity:1;background:#ff7f50}
+
+.products{padding:40px 20px;text-align:center}
+
+.search-bar{margin:20px 0}
+.search-bar input{width:60%;padding:10px;border-radius:5px;border:1px solid #ccc}
+
+body.searching .search-bar{position:fixed;top:70px;left:0;width:100%;background:white;padding:10px 0;margin:0;z-index:999}
+
+.product-grid{display:flex;overflow-x:auto;gap:20px;padding:20px;scrollbar-width:none}
+.product-grid::-webkit-scrollbar{display:none}
+
+.card{min-width:220px;background:white;padding:15px;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,0.1);flex-shrink:0}
+.card img{width:100%;height:150px;object-fit:cover;border-radius:10px}
+
+body.searching .products{margin-top:50px}
+
+body.searching .product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;overflow-x:hidden}
+
+@media(max-width:900px){body.searching .product-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){body.searching .product-grid{grid-template-columns:repeat(1,1fr)}}
+
+.about{padding:40px 20px;text-align:center}
+.contact{padding:40px 20px;background:#ffe4d6;text-align:center}
+.contact input,.contact textarea{width:80%;margin:10px 0;padding:10px;border-radius:5px;border:1px solid #ccc}
+
+footer{text-align:center;padding:15px;background:#333;color:white}

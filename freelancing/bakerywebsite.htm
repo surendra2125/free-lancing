@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sweet Treats Bakery</title>
+<link rel="stylesheet" href="bakerywebsite.css">
+</head>
+<body>
+
+<header>
+<h1>🍰 Sweet Treats</h1>
+<nav>
+<a href="#" onclick="goHome()">Home</a>
+<a href="#products">Products</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="slider" id="slider">
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1603532648955-039310d9ed75')"></div>
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1555507036-ab1f4038808a')"></div>
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1549931319-a545dcf3bc73')"></div>
+</div>
+
+<div class="hero-content">
+<h2>Freshly Baked Happiness</h2>
+<p>Try our latest delicious items 🍩</p>
+</div>
+
+<div class="dots">
+<div class="dot active" onclick="goToSlide(0)"></div>
+<div class="dot" onclick="goToSlide(1)"></div>
+<div class="dot" onclick="goToSlide(2)"></div>
+</div>
+</section>
+
+<section id="products" class="products">
+<h2>Our Products</h2>
+
+<div class="search-bar">
+<input type="text" id="searchInput" placeholder="Search products..." onkeyup="searchProducts()">
+</div>
+
+<div class="product-grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1603532648955-039310d9ed75"><h3>Chocolate Cake</h3></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a"><h3>Strawberry Pastry</h3></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73"><h3>Fresh Bread</h3></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1589307004390-7d3fdd3cbb0b"><h3>Donut</h3></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e"><h3>Cookies</h3></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1519864600265-abb23847ef2c"><h3>Cupcake</h3></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff"><h3>Baguette</h3></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1464306076886-debca5e8a6b0"><h3>Brownie</h3></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1606312619344-7c8c91d0e1a0"><h3>Muffin</h3></div>
+</div>
+</section>
+
+<section id="about" class="about">
+<h2>About Us</h2>
+<p>We are a small bakery dedicated to bringing fresh and delicious treats every day. Our mission is to spread happiness through every bite ❤️</p>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact Us</h2>
+<input type="text" placeholder="Your Name"><br>
+<input type="email" placeholder="Your Email"><br>
+<textarea placeholder="Your Message"></textarea><br>
+<button onclick="sendMessage()">Send</button>
+</section>
+
+<footer>
+<p>© 2026 Sweet Treats Bakery</p>
+</footer>
+
+<script src="bakerywebsite.js"></script>
+
+</body>
+</html>
